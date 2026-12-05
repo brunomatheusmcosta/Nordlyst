@@ -1,0 +1,6 @@
+{
+  "appId": "app.nordlyst.mobile",
+  "appName": "Nordlyst",
+  "webDir": "public",
+  "server": { "url": "https://SEU-DOMINIO.com", "androidScheme": "https" }
+}
